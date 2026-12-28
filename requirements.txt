@@ -3,3 +3,4 @@ torch
 flwr[simulation]
 matplotlib
 numpy
+python-docx

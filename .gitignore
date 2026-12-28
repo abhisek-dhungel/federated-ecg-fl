@@ -3,3 +3,6 @@ venv/
 __pycache__/
 *.pyc
 .DS_Store
+.mplconfig/
+results/seed_*.json
+results/personalized/*/*.pt
