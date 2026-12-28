@@ -6,3 +6,8 @@ __pycache__/
 .mplconfig/
 results/seed_*.json
 results/personalized/*/*.pt
+
+# Keep manuscript drafts and journal submission materials local.
+/submission/
+/PAPER.md
+/*.docx

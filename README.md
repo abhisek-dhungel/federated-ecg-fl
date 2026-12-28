@@ -89,7 +89,7 @@ From the repository root, with the virtual environment above activated:
 ```bash
 python data_prep.py
 python run_federated.py
-python -m submission.check_splits
+python check_splits.py
 ```
 
 The full run uses 48 recordings and 3 random seeds. On CPU this can take a long time.

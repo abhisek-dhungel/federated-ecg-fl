@@ -1,4 +1,4 @@
-"""Run from the repository root: .venv/bin/python -m submission.check_splits"""
+"""Check the original random splits after training: python check_splits.py"""
 
 import json
 from pathlib import Path
