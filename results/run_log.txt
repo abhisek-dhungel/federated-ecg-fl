@@ -1,0 +1,552 @@
+.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Loading patient data (48 clients from mit-bih-arrhythmia-database-1.0.0/RECORDS)...
+  Patient 100: 2271 beats
+  Patient 101: 1864 beats
+  Patient 102: 2185 beats
+  Patient 103: 2083 beats
+  Patient 104: 2227 beats
+  Patient 105: 2572 beats
+  Patient 106: 2027 beats
+  Patient 107: 2136 beats
+  Patient 108: 1762 beats
+  Patient 109: 2530 beats
+  Patient 111: 2124 beats
+  Patient 112: 2537 beats
+  Patient 113: 1793 beats
+  Patient 114: 1879 beats
+  Patient 115: 1951 beats
+  Patient 116: 2411 beats
+  Patient 117: 1534 beats
+  Patient 118: 2277 beats
+  Patient 119: 1987 beats
+  Patient 121: 1861 beats
+  Patient 122: 2474 beats
+  Patient 123: 1517 beats
+  Patient 124: 1618 beats
+  Patient 200: 2600 beats
+  Patient 201: 1962 beats
+  Patient 202: 2135 beats
+  Patient 203: 2979 beats
+  Patient 205: 2655 beats
+  Patient 207: 1859 beats
+  Patient 208: 2953 beats
+  Patient 209: 3004 beats
+  Patient 210: 2648 beats
+  Patient 212: 2747 beats
+  Patient 213: 3249 beats
+  Patient 214: 2260 beats
+  Patient 215: 3361 beats
+  Patient 217: 2208 beats
+  Patient 219: 2154 beats
+  Patient 220: 2046 beats
+  Patient 221: 2427 beats
+  Patient 222: 2481 beats
+  Patient 223: 2604 beats
+  Patient 228: 2052 beats
+  Patient 230: 2255 beats
+  Patient 231: 1570 beats
+  Patient 232: 1780 beats
+  Patient 233: 3077 beats
+  Patient 234: 2752 beats
+
+========== Seed 42 ==========
+  Patient 100: 1818 train beats, 453 test beats
+  Patient 101: 1493 train beats, 371 test beats
+  Patient 102: 1750 train beats, 435 test beats
+  Patient 103: 1667 train beats, 416 test beats
+  Patient 104: 1783 train beats, 444 test beats
+  Patient 105: 2058 train beats, 514 test beats
+  Patient 106: 1622 train beats, 405 test beats
+  Patient 107: 1710 train beats, 426 test beats
+  Patient 108: 1412 train beats, 350 test beats
+  Patient 109: 2025 train beats, 505 test beats
+  Patient 111: 1700 train beats, 424 test beats
+  Patient 112: 2030 train beats, 507 test beats
+  Patient 113: 1435 train beats, 358 test beats
+  Patient 114: 1505 train beats, 374 test beats
+  Patient 115: 1561 train beats, 390 test beats
+  Patient 116: 1930 train beats, 481 test beats
+  Patient 117: 1228 train beats, 306 test beats
+  Patient 118: 1822 train beats, 455 test beats
+  Patient 119: 1591 train beats, 396 test beats
+  Patient 121: 1490 train beats, 371 test beats
+  Patient 122: 1980 train beats, 494 test beats
+  Patient 123: 1215 train beats, 302 test beats
+  Patient 124: 1295 train beats, 323 test beats
+  Patient 200: 2081 train beats, 519 test beats
+  Patient 201: 1572 train beats, 390 test beats
+  Patient 202: 1709 train beats, 426 test beats
+  Patient 203: 2386 train beats, 593 test beats
+  Patient 205: 2125 train beats, 530 test beats
+  Patient 207: 1488 train beats, 371 test beats
+  Patient 208: 2364 train beats, 589 test beats
+  Patient 209: 2404 train beats, 600 test beats
+  Patient 210: 2119 train beats, 529 test beats
+  Patient 212: 2198 train beats, 549 test beats
+  Patient 213: 2601 train beats, 648 test beats
+  Patient 214: 1809 train beats, 451 test beats
+  Patient 215: 2691 train beats, 670 test beats
+  Patient 217: 1768 train beats, 440 test beats
+  Patient 219: 1725 train beats, 429 test beats
+  Patient 220: 1638 train beats, 408 test beats
+  Patient 221: 1942 train beats, 485 test beats
+  Patient 222: 1986 train beats, 495 test beats
+  Patient 223: 2086 train beats, 518 test beats
+  Patient 228: 1643 train beats, 409 test beats
+  Patient 230: 1805 train beats, 450 test beats
+  Patient 231: 1257 train beats, 313 test beats
+  Patient 232: 1425 train beats, 355 test beats
+  Patient 233: 2463 train beats, 614 test beats
+  Patient 234: 2203 train beats, 549 test beats
+
+Running federated training...
+  Round 1: accuracy=0.8290, macro_f1=0.1813
+  Round 2: accuracy=0.8345, macro_f1=0.2326
+  Round 3: accuracy=0.8470, macro_f1=0.2837
+  Round 4: accuracy=0.8556, macro_f1=0.3109
+  Round 5: accuracy=0.8587, macro_f1=0.3201
+  Round 6: accuracy=0.8577, macro_f1=0.3162
+  Round 7: accuracy=0.8567, macro_f1=0.3114
+  Round 8: accuracy=0.8596, macro_f1=0.3140
+  Round 9: accuracy=0.8583, macro_f1=0.3145
+  Round 10: accuracy=0.8554, macro_f1=0.3162
+
+Training local-only baseline (no collaboration)...
+  Patient 100 (local-only): acc=0.9978, macro_f1=0.3844
+  Patient 101 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 102 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 103 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 104 (local-only): acc=0.9932, macro_f1=0.3903
+  Patient 105 (local-only): acc=0.9961, macro_f1=0.3996
+  Patient 106 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 107 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 108 (local-only): acc=0.9943, macro_f1=0.2997
+  Patient 109 (local-only): acc=0.9941, macro_f1=0.3532
+  Patient 111 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 112 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 113 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 114 (local-only): acc=0.9920, macro_f1=0.4858
+  Patient 115 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 116 (local-only): acc=0.9958, macro_f1=0.3896
+  Patient 117 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 118 (local-only): acc=0.9956, macro_f1=0.5895
+  Patient 119 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 121 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 122 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 123 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 124 (local-only): acc=0.9845, macro_f1=0.6866
+  Patient 200 (local-only): acc=0.9846, macro_f1=0.4416
+  Patient 201 (local-only): acc=0.9821, macro_f1=0.5729
+  Patient 202 (local-only): acc=0.9859, macro_f1=0.5385
+  Patient 203 (local-only): acc=0.9882, macro_f1=0.3905
+  Patient 205 (local-only): acc=0.9981, macro_f1=0.5331
+  Patient 207 (local-only): acc=0.9865, macro_f1=0.5857
+  Patient 208 (local-only): acc=0.9779, macro_f1=0.5788
+  Patient 209 (local-only): acc=0.9900, macro_f1=0.3910
+  Patient 210 (local-only): acc=0.9905, macro_f1=0.6275
+  Patient 212 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 213 (local-only): acc=0.9707, macro_f1=0.7479
+  Patient 214 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 215 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 217 (local-only): acc=0.9977, macro_f1=0.5976
+  Patient 219 (local-only): acc=0.9953, macro_f1=0.3995
+  Patient 220 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 221 (local-only): acc=0.9959, macro_f1=0.3969
+  Patient 222 (local-only): acc=0.9414, macro_f1=0.3254
+  Patient 223 (local-only): acc=0.9826, macro_f1=0.5543
+  Patient 228 (local-only): acc=0.9976, macro_f1=0.3983
+  Patient 230 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 231 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 232 (local-only): acc=0.9944, macro_f1=0.3967
+  Patient 233 (local-only): acc=0.9919, macro_f1=0.3975
+  Patient 234 (local-only): acc=1.0000, macro_f1=0.4000
+
+Training centralized baseline (all patient train beats pooled)...
+  Centralized pooled: acc=0.9912, macro_f1=0.9452
+
+========== Seed 123 ==========
+  Patient 100: 1818 train beats, 453 test beats
+  Patient 101: 1493 train beats, 371 test beats
+  Patient 102: 1750 train beats, 435 test beats
+  Patient 103: 1667 train beats, 416 test beats
+  Patient 104: 1783 train beats, 444 test beats
+  Patient 105: 2058 train beats, 514 test beats
+  Patient 106: 1622 train beats, 405 test beats
+  Patient 107: 1710 train beats, 426 test beats
+  Patient 108: 1412 train beats, 350 test beats
+  Patient 109: 2025 train beats, 505 test beats
+  Patient 111: 1700 train beats, 424 test beats
+  Patient 112: 2030 train beats, 507 test beats
+  Patient 113: 1435 train beats, 358 test beats
+  Patient 114: 1505 train beats, 374 test beats
+  Patient 115: 1561 train beats, 390 test beats
+  Patient 116: 1930 train beats, 481 test beats
+  Patient 117: 1228 train beats, 306 test beats
+  Patient 118: 1822 train beats, 455 test beats
+  Patient 119: 1591 train beats, 396 test beats
+  Patient 121: 1490 train beats, 371 test beats
+  Patient 122: 1980 train beats, 494 test beats
+  Patient 123: 1215 train beats, 302 test beats
+  Patient 124: 1295 train beats, 323 test beats
+  Patient 200: 2081 train beats, 519 test beats
+  Patient 201: 1572 train beats, 390 test beats
+  Patient 202: 1709 train beats, 426 test beats
+  Patient 203: 2386 train beats, 593 test beats
+  Patient 205: 2125 train beats, 530 test beats
+  Patient 207: 1488 train beats, 371 test beats
+  Patient 208: 2364 train beats, 589 test beats
+  Patient 209: 2404 train beats, 600 test beats
+  Patient 210: 2119 train beats, 529 test beats
+  Patient 212: 2198 train beats, 549 test beats
+  Patient 213: 2601 train beats, 648 test beats
+  Patient 214: 1809 train beats, 451 test beats
+  Patient 215: 2691 train beats, 670 test beats
+  Patient 217: 1768 train beats, 440 test beats
+  Patient 219: 1725 train beats, 429 test beats
+  Patient 220: 1638 train beats, 408 test beats
+  Patient 221: 1942 train beats, 485 test beats
+  Patient 222: 1986 train beats, 495 test beats
+  Patient 223: 2086 train beats, 518 test beats
+  Patient 228: 1643 train beats, 409 test beats
+  Patient 230: 1805 train beats, 450 test beats
+  Patient 231: 1257 train beats, 313 test beats
+  Patient 232: 1425 train beats, 355 test beats
+  Patient 233: 2463 train beats, 614 test beats
+  Patient 234: 2203 train beats, 549 test beats
+
+Running federated training...
+  Round 1: accuracy=0.8290, macro_f1=0.1813
+  Round 2: accuracy=0.8341, macro_f1=0.2363
+  Round 3: accuracy=0.8450, macro_f1=0.2827
+  Round 4: accuracy=0.8486, macro_f1=0.2972
+  Round 5: accuracy=0.8521, macro_f1=0.3089
+  Round 6: accuracy=0.8516, macro_f1=0.3119
+  Round 7: accuracy=0.8468, macro_f1=0.3084
+  Round 8: accuracy=0.8407, macro_f1=0.3031
+  Round 9: accuracy=0.8366, macro_f1=0.3021
+  Round 10: accuracy=0.8335, macro_f1=0.2996
+
+Training local-only baseline (no collaboration)...
+  Patient 100 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 101 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 102 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 103 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 104 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 105 (local-only): acc=0.9922, macro_f1=0.3592
+  Patient 106 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 107 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 108 (local-only): acc=0.9943, macro_f1=0.3330
+
+===== RESUME Mon Dec 14 16:57:37 +0545 2026 =====
+.venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+Loading patient data (48 clients from mit-bih-arrhythmia-database-1.0.0/RECORDS)...
+  Patient 100: 2271 beats
+  Patient 101: 1864 beats
+  Patient 102: 2185 beats
+  Patient 103: 2083 beats
+  Patient 104: 2227 beats
+  Patient 105: 2572 beats
+  Patient 106: 2027 beats
+  Patient 107: 2136 beats
+  Patient 108: 1762 beats
+  Patient 109: 2530 beats
+  Patient 111: 2124 beats
+  Patient 112: 2537 beats
+  Patient 113: 1793 beats
+  Patient 114: 1879 beats
+  Patient 115: 1951 beats
+  Patient 116: 2411 beats
+  Patient 117: 1534 beats
+  Patient 118: 2277 beats
+  Patient 119: 1987 beats
+  Patient 121: 1861 beats
+  Patient 122: 2474 beats
+  Patient 123: 1517 beats
+  Patient 124: 1618 beats
+  Patient 200: 2600 beats
+  Patient 201: 1962 beats
+  Patient 202: 2135 beats
+  Patient 203: 2979 beats
+  Patient 205: 2655 beats
+  Patient 207: 1859 beats
+  Patient 208: 2953 beats
+  Patient 209: 3004 beats
+  Patient 210: 2648 beats
+  Patient 212: 2747 beats
+  Patient 213: 3249 beats
+  Patient 214: 2260 beats
+  Patient 215: 3361 beats
+  Patient 217: 2208 beats
+  Patient 219: 2154 beats
+  Patient 220: 2046 beats
+  Patient 221: 2427 beats
+  Patient 222: 2481 beats
+  Patient 223: 2604 beats
+  Patient 228: 2052 beats
+  Patient 230: 2255 beats
+  Patient 231: 1570 beats
+  Patient 232: 1780 beats
+  Patient 233: 3077 beats
+  Patient 234: 2752 beats
+
+========== Seed 42 already finished, loading saved result ==========
+
+========== Seed 123 ==========
+  Patient 100: 1818 train beats, 453 test beats
+  Patient 101: 1493 train beats, 371 test beats
+  Patient 102: 1750 train beats, 435 test beats
+  Patient 103: 1667 train beats, 416 test beats
+  Patient 104: 1783 train beats, 444 test beats
+  Patient 105: 2058 train beats, 514 test beats
+  Patient 106: 1622 train beats, 405 test beats
+  Patient 107: 1710 train beats, 426 test beats
+  Patient 108: 1412 train beats, 350 test beats
+  Patient 109: 2025 train beats, 505 test beats
+  Patient 111: 1700 train beats, 424 test beats
+  Patient 112: 2030 train beats, 507 test beats
+  Patient 113: 1435 train beats, 358 test beats
+  Patient 114: 1505 train beats, 374 test beats
+  Patient 115: 1561 train beats, 390 test beats
+  Patient 116: 1930 train beats, 481 test beats
+  Patient 117: 1228 train beats, 306 test beats
+  Patient 118: 1822 train beats, 455 test beats
+  Patient 119: 1591 train beats, 396 test beats
+  Patient 121: 1490 train beats, 371 test beats
+  Patient 122: 1980 train beats, 494 test beats
+  Patient 123: 1215 train beats, 302 test beats
+  Patient 124: 1295 train beats, 323 test beats
+  Patient 200: 2081 train beats, 519 test beats
+  Patient 201: 1572 train beats, 390 test beats
+  Patient 202: 1709 train beats, 426 test beats
+  Patient 203: 2386 train beats, 593 test beats
+  Patient 205: 2125 train beats, 530 test beats
+  Patient 207: 1488 train beats, 371 test beats
+  Patient 208: 2364 train beats, 589 test beats
+  Patient 209: 2404 train beats, 600 test beats
+  Patient 210: 2119 train beats, 529 test beats
+  Patient 212: 2198 train beats, 549 test beats
+  Patient 213: 2601 train beats, 648 test beats
+  Patient 214: 1809 train beats, 451 test beats
+  Patient 215: 2691 train beats, 670 test beats
+  Patient 217: 1768 train beats, 440 test beats
+  Patient 219: 1725 train beats, 429 test beats
+  Patient 220: 1638 train beats, 408 test beats
+  Patient 221: 1942 train beats, 485 test beats
+  Patient 222: 1986 train beats, 495 test beats
+  Patient 223: 2086 train beats, 518 test beats
+  Patient 228: 1643 train beats, 409 test beats
+  Patient 230: 1805 train beats, 450 test beats
+  Patient 231: 1257 train beats, 313 test beats
+  Patient 232: 1425 train beats, 355 test beats
+  Patient 233: 2463 train beats, 614 test beats
+  Patient 234: 2203 train beats, 549 test beats
+
+Running federated training...
+  Round 1: accuracy=0.8290, macro_f1=0.1813
+  Round 2: accuracy=0.8341, macro_f1=0.2363
+  Round 3: accuracy=0.8450, macro_f1=0.2827
+  Round 4: accuracy=0.8486, macro_f1=0.2972
+  Round 5: accuracy=0.8521, macro_f1=0.3089
+  Round 6: accuracy=0.8516, macro_f1=0.3119
+  Round 7: accuracy=0.8468, macro_f1=0.3084
+  Round 8: accuracy=0.8407, macro_f1=0.3031
+  Round 9: accuracy=0.8366, macro_f1=0.3021
+  Round 10: accuracy=0.8335, macro_f1=0.2996
+
+Training local-only baseline (no collaboration)...
+  Patient 100 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 101 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 102 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 103 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 104 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 105 (local-only): acc=0.9922, macro_f1=0.3592
+  Patient 106 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 107 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 108 (local-only): acc=0.9943, macro_f1=0.3330
+  Patient 109 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 111 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 112 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 113 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 114 (local-only): acc=0.9920, macro_f1=0.3861
+  Patient 115 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 116 (local-only): acc=0.9979, macro_f1=0.3951
+  Patient 117 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 118 (local-only): acc=0.9934, macro_f1=0.5607
+  Patient 119 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 121 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 122 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 123 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 124 (local-only): acc=0.9907, macro_f1=0.7590
+  Patient 200 (local-only): acc=0.9904, macro_f1=0.4557
+  Patient 201 (local-only): acc=0.9821, macro_f1=0.5706
+  Patient 202 (local-only): acc=0.9859, macro_f1=0.5440
+  Patient 203 (local-only): acc=0.9815, macro_f1=0.3848
+  Patient 205 (local-only): acc=0.9981, macro_f1=0.5526
+  Patient 207 (local-only): acc=0.9973, macro_f1=0.5973
+  Patient 208 (local-only): acc=0.9762, macro_f1=0.5761
+  Patient 209 (local-only): acc=0.9833, macro_f1=0.3851
+  Patient 210 (local-only): acc=0.9849, macro_f1=0.6276
+  Patient 212 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 213 (local-only): acc=0.9599, macro_f1=0.6993
+  Patient 214 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 215 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 217 (local-only): acc=0.9977, macro_f1=0.5966
+  Patient 219 (local-only): acc=0.9977, macro_f1=0.3998
+  Patient 220 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 221 (local-only): acc=0.9979, macro_f1=0.3985
+  Patient 222 (local-only): acc=0.9535, macro_f1=0.3283
+  Patient 223 (local-only): acc=0.9826, macro_f1=0.5725
+  Patient 228 (local-only): acc=0.9927, macro_f1=0.3964
+  Patient 230 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 231 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 232 (local-only): acc=0.9944, macro_f1=0.3968
+  Patient 233 (local-only): acc=0.9935, macro_f1=0.5311
+  Patient 234 (local-only): acc=1.0000, macro_f1=0.4000
+
+Training centralized baseline (all patient train beats pooled)...
+  Centralized pooled: acc=0.9897, macro_f1=0.9348
+
+========== Seed 2026 ==========
+  Patient 100: 1818 train beats, 453 test beats
+  Patient 101: 1493 train beats, 371 test beats
+  Patient 102: 1750 train beats, 435 test beats
+  Patient 103: 1667 train beats, 416 test beats
+  Patient 104: 1783 train beats, 444 test beats
+  Patient 105: 2058 train beats, 514 test beats
+  Patient 106: 1622 train beats, 405 test beats
+  Patient 107: 1710 train beats, 426 test beats
+  Patient 108: 1412 train beats, 350 test beats
+  Patient 109: 2025 train beats, 505 test beats
+  Patient 111: 1700 train beats, 424 test beats
+  Patient 112: 2030 train beats, 507 test beats
+  Patient 113: 1435 train beats, 358 test beats
+  Patient 114: 1505 train beats, 374 test beats
+  Patient 115: 1561 train beats, 390 test beats
+  Patient 116: 1930 train beats, 481 test beats
+  Patient 117: 1228 train beats, 306 test beats
+  Patient 118: 1822 train beats, 455 test beats
+  Patient 119: 1591 train beats, 396 test beats
+  Patient 121: 1490 train beats, 371 test beats
+  Patient 122: 1980 train beats, 494 test beats
+  Patient 123: 1215 train beats, 302 test beats
+  Patient 124: 1295 train beats, 323 test beats
+  Patient 200: 2081 train beats, 519 test beats
+  Patient 201: 1572 train beats, 390 test beats
+  Patient 202: 1709 train beats, 426 test beats
+  Patient 203: 2386 train beats, 593 test beats
+  Patient 205: 2125 train beats, 530 test beats
+  Patient 207: 1488 train beats, 371 test beats
+  Patient 208: 2364 train beats, 589 test beats
+  Patient 209: 2404 train beats, 600 test beats
+  Patient 210: 2119 train beats, 529 test beats
+  Patient 212: 2198 train beats, 549 test beats
+  Patient 213: 2601 train beats, 648 test beats
+  Patient 214: 1809 train beats, 451 test beats
+  Patient 215: 2691 train beats, 670 test beats
+  Patient 217: 1768 train beats, 440 test beats
+  Patient 219: 1725 train beats, 429 test beats
+  Patient 220: 1638 train beats, 408 test beats
+  Patient 221: 1942 train beats, 485 test beats
+  Patient 222: 1986 train beats, 495 test beats
+  Patient 223: 2086 train beats, 518 test beats
+  Patient 228: 1643 train beats, 409 test beats
+  Patient 230: 1805 train beats, 450 test beats
+  Patient 231: 1257 train beats, 313 test beats
+  Patient 232: 1425 train beats, 355 test beats
+  Patient 233: 2463 train beats, 614 test beats
+  Patient 234: 2203 train beats, 549 test beats
+
+Running federated training...
+  Round 1: accuracy=0.8290, macro_f1=0.1813
+  Round 2: accuracy=0.8372, macro_f1=0.2489
+  Round 3: accuracy=0.8454, macro_f1=0.2881
+  Round 4: accuracy=0.8483, macro_f1=0.3053
+  Round 5: accuracy=0.8448, macro_f1=0.3044
+  Round 6: accuracy=0.8421, macro_f1=0.3042
+  Round 7: accuracy=0.8369, macro_f1=0.3015
+  Round 8: accuracy=0.8350, macro_f1=0.3011
+  Round 9: accuracy=0.8372, macro_f1=0.3032
+  Round 10: accuracy=0.8277, macro_f1=0.2986
+
+Training local-only baseline (no collaboration)...
+  Patient 100 (local-only): acc=0.9978, macro_f1=0.3844
+  Patient 101 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 102 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 103 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 104 (local-only): acc=0.9932, macro_f1=0.3903
+  Patient 105 (local-only): acc=0.9981, macro_f1=0.5865
+  Patient 106 (local-only): acc=0.9975, macro_f1=0.3987
+  Patient 107 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 108 (local-only): acc=0.9914, macro_f1=0.2791
+  Patient 109 (local-only): acc=0.9980, macro_f1=0.3865
+  Patient 111 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 112 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 113 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 114 (local-only): acc=0.9973, macro_f1=0.5331
+  Patient 115 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 116 (local-only): acc=0.9958, macro_f1=0.3905
+  Patient 117 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 118 (local-only): acc=0.9978, macro_f1=0.5944
+  Patient 119 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 121 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 122 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 123 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 124 (local-only): acc=0.9907, macro_f1=0.5657
+  Patient 200 (local-only): acc=0.9904, macro_f1=0.5180
+  Patient 201 (local-only): acc=0.9795, macro_f1=0.5642
+  Patient 202 (local-only): acc=0.9906, macro_f1=0.5627
+  Patient 203 (local-only): acc=0.9815, macro_f1=0.3866
+  Patient 205 (local-only): acc=1.0000, macro_f1=0.6000
+  Patient 207 (local-only): acc=0.9892, macro_f1=0.5892
+  Patient 208 (local-only): acc=0.9898, macro_f1=0.5912
+  Patient 209 (local-only): acc=0.9750, macro_f1=0.3765
+  Patient 210 (local-only): acc=0.9924, macro_f1=0.6946
+  Patient 212 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 213 (local-only): acc=0.9660, macro_f1=0.7235
+  Patient 214 (local-only): acc=0.9956, macro_f1=0.3975
+  Patient 215 (local-only): acc=1.0000, macro_f1=0.4000
+  Patient 217 (local-only): acc=1.0000, macro_f1=0.6000
+  Patient 219 (local-only): acc=0.9953, macro_f1=0.3908
+  Patient 220 (local-only): acc=0.9951, macro_f1=0.3884
+  Patient 221 (local-only): acc=0.9979, macro_f1=0.3985
+  Patient 222 (local-only): acc=0.9717, macro_f1=0.3619
+  Patient 223 (local-only): acc=0.9826, macro_f1=0.6570
+  Patient 228 (local-only): acc=0.9976, macro_f1=0.3983
+  Patient 230 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 231 (local-only): acc=1.0000, macro_f1=0.2000
+  Patient 232 (local-only): acc=0.9972, macro_f1=0.3984
+  Patient 233 (local-only): acc=0.9935, macro_f1=0.6971
+  Patient 234 (local-only): acc=1.0000, macro_f1=0.4000
+
+Training centralized baseline (all patient train beats pooled)...
+  Centralized pooled: acc=0.9919, macro_f1=0.9525
+
+Aggregating results across seeds...
+
+Pooled test results (mean ± std over seeds):
+  Local-only    acc=0.9934±0.0005  macro_f1=0.9565±0.0059
+  Federated     acc=0.8389±0.0146  macro_f1=0.3048±0.0099
+  Centralized   acc=0.9909±0.0011  macro_f1=0.9442±0.0089
+
+Per-class F1 (mean over seeds):
+Class                   Local  Federated    Central
+Normal                 0.9967     0.9166     0.9955
+Supraventricular       0.9348     0.0224     0.9163
+Ventricular            0.9811     0.5851     0.9726
+Fusion                 0.8714     0.0000     0.8417
+Unknown                0.9986     0.0000     0.9947
+
+Worst local patients by macro-F1: ['101', '103', '111', '112', '115']
+  Patient 101: local macro-F1=0.2000, federated macro-F1=0.2000
+  Patient 103: local macro-F1=0.2000, federated macro-F1=0.2000
+  Patient 111: local macro-F1=0.2000, federated macro-F1=0.1951
+  Patient 112: local macro-F1=0.2000, federated macro-F1=0.2000
+  Patient 115: local macro-F1=0.2000, federated macro-F1=0.2000
+
+Generating comparison plots...
+Plot saved: federated_vs_local_comparison.png
+Plot saved: worst_patients_federated_progress.png
+
+Saved tables: results/summary.json, results/patient_table.csv, results/class_metrics.csv

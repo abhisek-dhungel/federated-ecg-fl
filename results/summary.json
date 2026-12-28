@@ -1,0 +1,1096 @@
+{
+  "config": {
+    "patients": [
+      "100",
+      "101",
+      "102",
+      "103",
+      "104",
+      "105",
+      "106",
+      "107",
+      "108",
+      "109",
+      "111",
+      "112",
+      "113",
+      "114",
+      "115",
+      "116",
+      "117",
+      "118",
+      "119",
+      "121",
+      "122",
+      "123",
+      "124",
+      "200",
+      "201",
+      "202",
+      "203",
+      "205",
+      "207",
+      "208",
+      "209",
+      "210",
+      "212",
+      "213",
+      "214",
+      "215",
+      "217",
+      "219",
+      "220",
+      "221",
+      "222",
+      "223",
+      "228",
+      "230",
+      "231",
+      "232",
+      "233",
+      "234"
+    ],
+    "num_patients": 48,
+    "num_rounds": 10,
+    "epochs_per_round": 5,
+    "local_epochs": 50,
+    "seeds": [
+      42,
+      123,
+      2026
+    ],
+    "device": "cpu"
+  },
+  "federated": {
+    "accuracy": {
+      "mean": 0.8388608947930981,
+      "std": 0.01463969886609442
+    },
+    "macro_f1": {
+      "mean": 0.3048152047265791,
+      "std": 0.009907756005126021
+    },
+    "weighted_f1": {
+      "mean": 0.7987392715550908,
+      "std": 0.011115855656383592
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "Normal",
+        "precision": {
+          "mean": 0.8855347488984028,
+          "std": 0.003645253842771861
+        },
+        "recall": {
+          "mean": 0.9499889478337754,
+          "std": 0.01913070593497309
+        },
+        "f1": {
+          "mean": 0.9165819753585102,
+          "std": 0.010241970824978321
+        },
+        "support_mean": 18096.0
+      },
+      {
+        "class_id": 1,
+        "class_name": "Supraventricular",
+        "precision": {
+          "mean": 0.31981155824073076,
+          "std": 0.13466259784701926
+        },
+        "recall": {
+          "mean": 0.011663597298956415,
+          "std": 0.0010632601642534547
+        },
+        "f1": {
+          "mean": 0.022407879830017616,
+          "std": 0.002043544138009123
+        },
+        "support_mean": 543.0
+      },
+      {
+        "class_id": 2,
+        "class_name": "Ventricular",
+        "precision": {
+          "mean": 0.4712450592988953,
+          "std": 0.05941539743071669
+        },
+        "recall": {
+          "mean": 0.7786312849162011,
+          "std": 0.029162867343325564
+        },
+        "f1": {
+          "mean": 0.5850861684443678,
+          "std": 0.04073396366378939
+        },
+        "support_mean": 1432.0
+      },
+      {
+        "class_id": 3,
+        "class_name": "Fusion",
+        "precision": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "support_mean": 155.0
+      },
+      {
+        "class_id": 4,
+        "class_name": "Unknown",
+        "precision": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "recall": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "f1": {
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "support_mean": 1604.0
+      }
+    ]
+  },
+  "local_only": {
+    "accuracy": {
+      "mean": 0.9934035730645899,
+      "std": 0.00047825499353691323
+    },
+    "macro_f1": {
+      "mean": 0.9565260366425398,
+      "std": 0.005875979605529062
+    },
+    "weighted_f1": {
+      "mean": 0.99338457617944,
+      "std": 0.00046688820191487
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "Normal",
+        "precision": {
+          "mean": 0.9959536098722603,
+          "std": 0.0002824295275341952
+        },
+        "recall": {
+          "mean": 0.9974395814913057,
+          "std": 0.00013907004191113202
+        },
+        "f1": {
+          "mean": 0.9966960352487498,
+          "std": 0.00019947515246808474
+        },
+        "support_mean": 18096.0
+      },
+      {
+        "class_id": 1,
+        "class_name": "Supraventricular",
+        "precision": {
+          "mean": 0.9460265831668254,
+          "std": 0.011714584871312368
+        },
+        "recall": {
+          "mean": 0.9238796807857582,
+          "std": 0.0021265203285069033
+        },
+        "f1": {
+          "mean": 0.9348051916940413,
+          "std": 0.006708301083292528
+        },
+        "support_mean": 543.0
+      },
+      {
+        "class_id": 2,
+        "class_name": "Ventricular",
+        "precision": {
+          "mean": 0.9856886690142597,
+          "std": 0.004439773141972303
+        },
+        "recall": {
+          "mean": 0.9764897579143389,
+          "std": 0.005287624158100797
+        },
+        "f1": {
+          "mean": 0.9810555342390584,
+          "std": 0.0024478042734073524
+        },
+        "support_mean": 1432.0
+      },
+      {
+        "class_id": 3,
+        "class_name": "Fusion",
+        "precision": {
+          "mean": 0.869938804593847,
+          "std": 0.03370712885748327
+        },
+        "recall": {
+          "mean": 0.8731182795698924,
+          "std": 0.013430103222362181
+        },
+        "f1": {
+          "mean": 0.8714248922856327,
+          "std": 0.022888070902731626
+        },
+        "support_mean": 155.0
+      },
+      {
+        "class_id": 4,
+        "class_name": "Unknown",
+        "precision": {
+          "mean": 0.9991679666376688,
+          "std": 0.0007205621337969749
+        },
+        "recall": {
+          "mean": 0.9981296758104738,
+          "std": 0.0006234413965087171
+        },
+        "f1": {
+          "mean": 0.9986485297452165,
+          "std": 0.0006492253665039164
+        },
+        "support_mean": 1604.0
+      }
+    ]
+  },
+  "centralized": {
+    "accuracy": {
+      "mean": 0.9909299129638112,
+      "std": 0.0010946223678743444
+    },
+    "macro_f1": {
+      "mean": 0.9441626265853996,
+      "std": 0.008927117245904288
+    },
+    "weighted_f1": {
+      "mean": 0.9908975470246949,
+      "std": 0.0011204831600963824
+    },
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "Normal",
+        "precision": {
+          "mean": 0.9952877101619877,
+          "std": 0.0011740753976944016
+        },
+        "recall": {
+          "mean": 0.9957633362805777,
+          "std": 0.0005671531210706109
+        },
+        "f1": {
+          "mean": 0.9955251217033645,
+          "std": 0.0005797932595305333
+        },
+        "support_mean": 18096.0
+      },
+      {
+        "class_id": 1,
+        "class_name": "Supraventricular",
+        "precision": {
+          "mean": 0.9191210661159795,
+          "std": 0.011984276920397857
+        },
+        "recall": {
+          "mean": 0.9134438305709024,
+          "std": 0.011049723756906049
+        },
+        "f1": {
+          "mean": 0.9162597202640325,
+          "std": 0.01064370764498943
+        },
+        "support_mean": 543.0
+      },
+      {
+        "class_id": 2,
+        "class_name": "Ventricular",
+        "precision": {
+          "mean": 0.9738747147927377,
+          "std": 0.0018867053547078707
+        },
+        "recall": {
+          "mean": 0.971368715083799,
+          "std": 0.009237958488354037
+        },
+        "f1": {
+          "mean": 0.9725998066579719,
+          "std": 0.0038961167136831983
+        },
+        "support_mean": 1432.0
+      },
+      {
+        "class_id": 3,
+        "class_name": "Fusion",
+        "precision": {
+          "mean": 0.8619286840031521,
+          "std": 0.04339351941727896
+        },
+        "recall": {
+          "mean": 0.8236559139784946,
+          "std": 0.042956955603092865
+        },
+        "f1": {
+          "mean": 0.8417200765026851,
+          "std": 0.032871921947413986
+        },
+        "support_mean": 155.0
+      },
+      {
+        "class_id": 4,
+        "class_name": "Unknown",
+        "precision": {
+          "mean": 0.9931647092490387,
+          "std": 0.001638612727118794
+        },
+        "recall": {
+          "mean": 0.9962593516209477,
+          "std": 0.002493765586034924
+        },
+        "f1": {
+          "mean": 0.9947084077989444,
+          "std": 0.001620589767930434
+        },
+        "support_mean": 1604.0
+      }
+    ]
+  },
+  "worst_local_patients_by_macro_f1": [
+    "101",
+    "103",
+    "111",
+    "112",
+    "115"
+  ],
+  "patient_table": [
+    {
+      "patient": "100",
+      "local_accuracy_mean": 0.9985283296541575,
+      "local_accuracy_std": 0.0012745039054958692,
+      "local_macro_f1_mean": 0.38959428029976745,
+      "local_macro_f1_std": 0.009011617605061618,
+      "federated_accuracy_mean": 0.9867549668874173,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.19866666666666669,
+      "federated_macro_f1_std": 0.0,
+      "centralized_accuracy_mean": 0.9977924944812363,
+      "centralized_accuracy_std": 1.3597399555105182e-16,
+      "centralized_macro_f1_mean": 0.381594718131031,
+      "centralized_macro_f1_std": 6.798699777552591e-17
+    },
+    {
+      "patient": "101",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 0.9991015274034142,
+      "centralized_accuracy_std": 0.0015562001864949753,
+      "centralized_macro_f1_mean": 0.19991003148897887,
+      "centralized_macro_f1_std": 0.00015583003216994735
+    },
+    {
+      "patient": "102",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 0.04291187739463601,
+      "federated_accuracy_std": 0.0013272419981370707,
+      "federated_macro_f1_mean": 0.018057916691400878,
+      "federated_macro_f1_std": 0.0007727173644635617,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.4000000000000001,
+      "centralized_macro_f1_std": 6.798699777552591e-17
+    },
+    {
+      "patient": "103",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "104",
+      "local_accuracy_mean": 0.9954954954954954,
+      "local_accuracy_std": 0.0039010153323623606,
+      "local_macro_f1_mean": 0.3935426400276329,
+      "local_macro_f1_std": 0.005592237777450761,
+      "federated_accuracy_mean": 0.07207207207207207,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.02851015217605683,
+      "federated_macro_f1_std": 0.00031750467680226096,
+      "centralized_accuracy_mean": 0.990990990990991,
+      "centralized_accuracy_std": 0.008120610980774776,
+      "centralized_macro_f1_mean": 0.3904288234409415,
+      "centralized_macro_f1_std": 0.010985065592490838
+    },
+    {
+      "patient": "105",
+      "local_accuracy_mean": 0.9954604409857328,
+      "local_accuracy_std": 0.0029718389720854886,
+      "local_macro_f1_mean": 0.448427429764006,
+      "local_macro_f1_std": 0.12124150344378824,
+      "federated_accuracy_mean": 0.9785992217898832,
+      "federated_accuracy_std": 0.0019455252918287869,
+      "federated_macro_f1_mean": 0.22234341269471494,
+      "federated_macro_f1_std": 0.02165409213276266,
+      "centralized_accuracy_mean": 0.9837872892347601,
+      "centralized_accuracy_std": 0.0029718389720855493,
+      "centralized_macro_f1_mean": 0.3420108113936034,
+      "centralized_macro_f1_std": 0.02977020052736785
+    },
+    {
+      "patient": "106",
+      "local_accuracy_mean": 0.9991769547325102,
+      "local_accuracy_std": 0.0014255562202212788,
+      "local_macro_f1_mean": 0.39956738048886004,
+      "local_macro_f1_std": 0.0007493189736400347,
+      "federated_accuracy_mean": 0.9160493827160495,
+      "federated_accuracy_std": 0.01076271344084119,
+      "federated_macro_f1_mean": 0.3502300009729991,
+      "federated_macro_f1_std": 0.0071989615306999235,
+      "centralized_accuracy_mean": 0.9983539094650206,
+      "centralized_accuracy_std": 0.002851112440442622,
+      "centralized_macro_f1_mean": 0.39913200025718504,
+      "centralized_macro_f1_std": 0.0015034196555121432
+    },
+    {
+      "patient": "107",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 0.003129890453834116,
+      "federated_accuracy_std": 0.001355282322041375,
+      "federated_macro_f1_mean": 0.038888888888888896,
+      "federated_macro_f1_std": 0.009622504486493764,
+      "centralized_accuracy_mean": 0.9992175273865415,
+      "centralized_accuracy_std": 0.0013552823220413946,
+      "centralized_macro_f1_mean": 0.39991958182549253,
+      "centralized_macro_f1_std": 0.00013928836409884984
+    },
+    {
+      "patient": "108",
+      "local_accuracy_mean": 0.9933333333333333,
+      "local_accuracy_std": 0.0016495721976846648,
+      "local_macro_f1_mean": 0.3039645513026808,
+      "local_macro_f1_std": 0.027204428587000805,
+      "federated_accuracy_mean": 0.46285714285714286,
+      "federated_accuracy_std": 0.08060991988380507,
+      "federated_macro_f1_mean": 0.12838197787389774,
+      "federated_macro_f1_std": 0.014725341686430474,
+      "centralized_accuracy_mean": 0.9914285714285714,
+      "centralized_accuracy_std": 0.0028571428571428914,
+      "centralized_macro_f1_mean": 0.3634171270278234,
+      "centralized_macro_f1_std": 0.012624494574209787
+    },
+    {
+      "patient": "109",
+      "local_accuracy_mean": 0.9973597359735974,
+      "local_accuracy_std": 0.0030248024389147483,
+      "local_macro_f1_mean": 0.3799033366904821,
+      "local_macro_f1_std": 0.02405869530977311,
+      "federated_accuracy_mean": 0.7630363036303631,
+      "federated_accuracy_std": 0.14800352019241791,
+      "federated_macro_f1_mean": 0.18346470319032693,
+      "federated_macro_f1_std": 0.027589924891787777,
+      "centralized_accuracy_mean": 0.998019801980198,
+      "centralized_accuracy_std": 0.001980198019801982,
+      "centralized_macro_f1_mean": 0.3895428536665501,
+      "centralized_macro_f1_std": 0.00905671202996617
+    },
+    {
+      "patient": "111",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 0.9520440251572326,
+      "federated_accuracy_std": 0.020058727707819298,
+      "federated_macro_f1_mean": 0.1950720888163733,
+      "federated_macro_f1_std": 0.0021166402863651975,
+      "centralized_accuracy_mean": 0.9937106918238993,
+      "centralized_accuracy_std": 0.0054467006527323175,
+      "centralized_macro_f1_mean": 0.19936808846761456,
+      "centralized_macro_f1_std": 0.0005472514399901722
+    },
+    {
+      "patient": "112",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "113",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 0.9972067039106145,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.19972027972027973,
+      "federated_macro_f1_std": 0.0,
+      "centralized_accuracy_mean": 0.9990689013035382,
+      "centralized_accuracy_std": 0.0016127102491330471,
+      "centralized_macro_f1_mean": 0.33324009324009324,
+      "centralized_macro_f1_std": 0.11563155041671946
+    },
+    {
+      "patient": "114",
+      "local_accuracy_mean": 0.9937611408199644,
+      "local_accuracy_std": 0.0030874345945969416,
+      "local_macro_f1_mean": 0.4683404425904003,
+      "local_macro_f1_std": 0.07501753932896028,
+      "federated_accuracy_mean": 0.7281639928698752,
+      "federated_accuracy_std": 0.1386856237376473,
+      "federated_macro_f1_mean": 0.19953940575156415,
+      "federated_macro_f1_std": 0.03888026493052681,
+      "centralized_accuracy_mean": 0.9937611408199644,
+      "centralized_accuracy_std": 0.0015437172972984708,
+      "centralized_macro_f1_mean": 0.43269318632586007,
+      "centralized_macro_f1_std": 0.05781373598490463
+    },
+    {
+      "patient": "115",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "116",
+      "local_accuracy_mean": 0.9965349965349967,
+      "local_accuracy_std": 0.001200312409957674,
+      "local_macro_f1_mean": 0.3917235769783802,
+      "local_macro_f1_std": 0.00298575317223093,
+      "federated_accuracy_mean": 0.9972279972279973,
+      "federated_accuracy_std": 0.001200312409957674,
+      "federated_macro_f1_mean": 0.3932836665914963,
+      "federated_macro_f1_std": 0.002807878420626974,
+      "centralized_accuracy_mean": 0.9972279972279973,
+      "centralized_accuracy_std": 0.001200312409957674,
+      "centralized_macro_f1_mean": 0.3948322535059368,
+      "centralized_macro_f1_std": 0.00012564720487957356
+    },
+    {
+      "patient": "117",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 0.6372549019607843,
+      "federated_accuracy_std": 0.2344984732145129,
+      "federated_macro_f1_mean": 0.15239820023242032,
+      "federated_macro_f1_std": 0.03456409329248767,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "118",
+      "local_accuracy_mean": 0.9956043956043956,
+      "local_accuracy_std": 0.00219780219780219,
+      "local_macro_f1_mean": 0.5815447578072558,
+      "local_macro_f1_std": 0.01818410216349699,
+      "federated_accuracy_mean": 0.7260073260073261,
+      "federated_accuracy_std": 0.202392802928198,
+      "federated_macro_f1_mean": 0.1680046198990759,
+      "federated_macro_f1_std": 0.027896925768580248,
+      "centralized_accuracy_mean": 0.989010989010989,
+      "centralized_accuracy_std": 0.003806705071579937,
+      "centralized_macro_f1_mean": 0.5424021622046079,
+      "centralized_macro_f1_std": 0.044923125689509125
+    },
+    {
+      "patient": "119",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.4000000000000001,
+      "federated_macro_f1_std": 6.798699777552591e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.4000000000000001,
+      "centralized_macro_f1_std": 6.798699777552591e-17
+    },
+    {
+      "patient": "121",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 0.9991015274034142,
+      "centralized_accuracy_std": 0.0015562001864949753,
+      "centralized_macro_f1_mean": 0.19991003148897887,
+      "centralized_macro_f1_std": 0.00015583003216994735
+    },
+    {
+      "patient": "122",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "123",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 0.9977924944812363,
+      "centralized_accuracy_std": 0.0019117558582438037,
+      "centralized_macro_f1_mean": 0.1997788833609729,
+      "centralized_macro_f1_std": 0.00019149262659691235
+    },
+    {
+      "patient": "124",
+      "local_accuracy_mean": 0.9886480908152735,
+      "local_accuracy_std": 0.0035749242674280005,
+      "local_macro_f1_mean": 0.67044294847208,
+      "local_macro_f1_std": 0.09767340775852455,
+      "federated_accuracy_mean": 0.9721362229102167,
+      "federated_accuracy_std": 0.006191950464396245,
+      "federated_macro_f1_mean": 0.36973115630996106,
+      "federated_macro_f1_std": 0.029276833915523874,
+      "centralized_accuracy_mean": 0.9886480908152735,
+      "centralized_accuracy_std": 0.0017874621337140323,
+      "centralized_macro_f1_mean": 0.5472952453392897,
+      "centralized_macro_f1_std": 0.017044350692804782
+    },
+    {
+      "patient": "200",
+      "local_accuracy_mean": 0.9884393063583815,
+      "local_accuracy_std": 0.0033372847930036474,
+      "local_macro_f1_mean": 0.47174287771413465,
+      "local_macro_f1_std": 0.04064830702683546,
+      "federated_accuracy_mean": 0.9678869621066153,
+      "federated_accuracy_std": 0.004449713057338133,
+      "federated_macro_f1_mean": 0.38918526272013176,
+      "federated_macro_f1_std": 0.0018917743468837894,
+      "centralized_accuracy_mean": 0.9749518304431599,
+      "centralized_accuracy_std": 0.005097786726521353,
+      "centralized_macro_f1_mean": 0.4437773466372388,
+      "centralized_macro_f1_std": 0.026608760810884233
+    },
+    {
+      "patient": "201",
+      "local_accuracy_mean": 0.9811965811965812,
+      "local_accuracy_std": 0.00148038530561442,
+      "local_macro_f1_mean": 0.5692146558360364,
+      "local_macro_f1_std": 0.004474110052938952,
+      "federated_accuracy_mean": 0.8427350427350427,
+      "federated_accuracy_std": 0.009707535633846588,
+      "federated_macro_f1_mean": 0.22378357892735812,
+      "federated_macro_f1_std": 0.033653440889182255,
+      "centralized_accuracy_mean": 0.9769230769230769,
+      "centralized_accuracy_std": 0.002564102564102555,
+      "centralized_macro_f1_mean": 0.5553009177454616,
+      "centralized_macro_f1_std": 0.002044065739737267
+    },
+    {
+      "patient": "202",
+      "local_accuracy_mean": 0.9874804381846635,
+      "local_accuracy_std": 0.002710564644082725,
+      "local_macro_f1_mean": 0.5484036467070859,
+      "local_macro_f1_std": 0.012648261942563306,
+      "federated_accuracy_mean": 0.9687010954616588,
+      "federated_accuracy_std": 0.002710564644082789,
+      "federated_macro_f1_mean": 0.21732835685856658,
+      "federated_macro_f1_std": 0.03580087642531969,
+      "centralized_accuracy_mean": 0.9906103286384976,
+      "centralized_accuracy_std": 0.006210683828790146,
+      "centralized_macro_f1_mean": 0.5512546647566238,
+      "centralized_macro_f1_std": 0.05165479197929263
+    },
+    {
+      "patient": "203",
+      "local_accuracy_mean": 0.9836987071388421,
+      "local_accuracy_std": 0.0038944368916669484,
+      "local_macro_f1_mean": 0.38730794737633495,
+      "local_macro_f1_std": 0.0029221684147322543,
+      "federated_accuracy_mean": 0.9005059021922429,
+      "federated_accuracy_std": 0.030911134535958465,
+      "federated_macro_f1_mean": 0.32928468545614864,
+      "federated_macro_f1_std": 0.013342000663534076,
+      "centralized_accuracy_mean": 0.9713322091062394,
+      "centralized_accuracy_std": 0.010257609663234756,
+      "centralized_macro_f1_mean": 0.38217790131307466,
+      "centralized_macro_f1_std": 0.0044803701728407044
+    },
+    {
+      "patient": "205",
+      "local_accuracy_mean": 0.9987421383647798,
+      "local_accuracy_std": 0.0010893401305464635,
+      "local_macro_f1_mean": 0.5619105208220855,
+      "local_macro_f1_std": 0.03439065537695081,
+      "federated_accuracy_mean": 0.9911949685534592,
+      "federated_accuracy_std": 0.002178680261092927,
+      "federated_macro_f1_mean": 0.3777288355714877,
+      "federated_macro_f1_std": 0.010585177788217251,
+      "centralized_accuracy_mean": 0.9993710691823899,
+      "centralized_accuracy_std": 0.0010893401305464635,
+      "centralized_macro_f1_mean": 0.577712989957888,
+      "centralized_macro_f1_std": 0.038602233741735915
+    },
+    {
+      "patient": "207",
+      "local_accuracy_mean": 0.991015274034142,
+      "local_accuracy_std": 0.005610959567294131,
+      "local_macro_f1_mean": 0.5907436036475843,
+      "local_macro_f1_std": 0.0059517911070476525,
+      "federated_accuracy_mean": 0.3036837376460018,
+      "federated_accuracy_std": 0.20035737451595836,
+      "federated_macro_f1_mean": 0.11411951183718412,
+      "federated_macro_f1_std": 0.06434120313282927,
+      "centralized_accuracy_mean": 0.9892183288409703,
+      "centralized_accuracy_std": 0.002695417789757404,
+      "centralized_macro_f1_mean": 0.5874756263472537,
+      "centralized_macro_f1_std": 0.0015771130910840242
+    },
+    {
+      "patient": "208",
+      "local_accuracy_mean": 0.9813242784380306,
+      "local_accuracy_std": 0.007400507544211676,
+      "local_macro_f1_mean": 0.5820596217017026,
+      "local_macro_f1_std": 0.008030875541869462,
+      "federated_accuracy_mean": 0.8630447085455574,
+      "federated_accuracy_std": 0.005186842891857205,
+      "federated_macro_f1_mean": 0.37227935849407934,
+      "federated_macro_f1_std": 0.0026920811068372333,
+      "centralized_accuracy_mean": 0.9734012450481041,
+      "centralized_accuracy_std": 0.0009802211701012416,
+      "centralized_macro_f1_mean": 0.5760904581203895,
+      "centralized_macro_f1_std": 0.004548531940012552
+    },
+    {
+      "patient": "209",
+      "local_accuracy_mean": 0.9827777777777778,
+      "local_accuracy_std": 0.007515416254704829,
+      "local_macro_f1_mean": 0.38417596968189766,
+      "local_macro_f1_std": 0.007290880239622441,
+      "federated_accuracy_mean": 0.8805555555555555,
+      "federated_accuracy_std": 0.002545875386086576,
+      "federated_macro_f1_mean": 0.20868485874870382,
+      "federated_macro_f1_std": 0.007411374579070039,
+      "centralized_accuracy_mean": 0.9844444444444443,
+      "centralized_accuracy_std": 0.0041943524640392915,
+      "centralized_macro_f1_mean": 0.38567016324614184,
+      "centralized_macro_f1_std": 0.004066870903032149
+    },
+    {
+      "patient": "210",
+      "local_accuracy_mean": 0.9892879647132955,
+      "local_accuracy_std": 0.003935096407308417,
+      "local_macro_f1_mean": 0.6498660140096755,
+      "local_macro_f1_std": 0.038733640115770365,
+      "federated_accuracy_mean": 0.9760554505356017,
+      "federated_accuracy_std": 0.005775142652748375,
+      "federated_macro_f1_mean": 0.37768504299497124,
+      "federated_macro_f1_std": 0.009933923478498214,
+      "centralized_accuracy_mean": 0.9829867674858224,
+      "centralized_accuracy_std": 0.007561436672967881,
+      "centralized_macro_f1_mean": 0.509026200368026,
+      "centralized_macro_f1_std": 0.10835084359253526
+    },
+    {
+      "patient": "212",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "213",
+      "local_accuracy_mean": 0.9655349794238682,
+      "local_accuracy_std": 0.00541957497574726,
+      "local_macro_f1_mean": 0.7235568273277143,
+      "local_macro_f1_std": 0.02432994682309777,
+      "federated_accuracy_mean": 0.8775720164609053,
+      "federated_accuracy_std": 0.0017819452752766308,
+      "federated_macro_f1_mean": 0.36539797007815483,
+      "federated_macro_f1_std": 0.003493140189245921,
+      "centralized_accuracy_mean": 0.9593621399176954,
+      "centralized_accuracy_std": 0.004714584048308438,
+      "centralized_macro_f1_mean": 0.7121277408601895,
+      "centralized_macro_f1_std": 0.012701584614465628
+    },
+    {
+      "patient": "214",
+      "local_accuracy_mean": 0.9985218033998522,
+      "local_accuracy_std": 0.0025603116150315786,
+      "local_macro_f1_mean": 0.3991732673267327,
+      "local_macro_f1_std": 0.0014319429943762513,
+      "federated_accuracy_mean": 0.925351071692535,
+      "federated_accuracy_std": 0.012608072512366598,
+      "federated_macro_f1_mean": 0.2934991885758958,
+      "federated_macro_f1_std": 0.028428668408656033,
+      "centralized_accuracy_mean": 0.9889135254988913,
+      "centralized_accuracy_std": 0.003840467422547432,
+      "centralized_macro_f1_mean": 0.3935619228134924,
+      "centralized_macro_f1_std": 0.003593797068580202
+    },
+    {
+      "patient": "215",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 0.964179104477612,
+      "federated_accuracy_std": 0.0014925373134328512,
+      "federated_macro_f1_mean": 0.2763760048422896,
+      "federated_macro_f1_std": 0.008156689389740268,
+      "centralized_accuracy_mean": 0.9925373134328358,
+      "centralized_accuracy_std": 0.006505819318717439,
+      "centralized_macro_f1_mean": 0.38474939345138387,
+      "centralized_macro_f1_std": 0.01188822523764293
+    },
+    {
+      "patient": "217",
+      "local_accuracy_mean": 0.9984848484848484,
+      "local_accuracy_std": 0.0013121597027037195,
+      "local_macro_f1_mean": 0.5980874190459837,
+      "local_macro_f1_std": 0.0017262329498575874,
+      "federated_accuracy_mean": 0.1674242424242424,
+      "federated_accuracy_std": 0.006943296507508836,
+      "federated_macro_f1_mean": 0.1380715679336213,
+      "federated_macro_f1_std": 0.010345726689367236,
+      "centralized_accuracy_mean": 0.996969696969697,
+      "centralized_accuracy_std": 0.0034716482537544284,
+      "centralized_macro_f1_mean": 0.595312220369423,
+      "centralized_macro_f1_std": 0.0055998588035369315
+    },
+    {
+      "patient": "219",
+      "local_accuracy_mean": 0.9961149961149961,
+      "local_accuracy_std": 0.0013458048232857954,
+      "local_macro_f1_mean": 0.3967012887499826,
+      "local_macro_f1_std": 0.005090670345050027,
+      "federated_accuracy_mean": 0.98989898989899,
+      "federated_accuracy_std": 0.0013458048232858595,
+      "federated_macro_f1_mean": 0.36658284137627656,
+      "federated_macro_f1_std": 0.006735585762712344,
+      "centralized_accuracy_mean": 0.9953379953379953,
+      "centralized_accuracy_std": 0.0023310023310023076,
+      "centralized_macro_f1_mean": 0.39403423777537777,
+      "centralized_macro_f1_std": 0.004970756777762547
+    },
+    {
+      "patient": "220",
+      "local_accuracy_mean": 0.9983660130718954,
+      "local_accuracy_std": 0.002830148378380508,
+      "local_macro_f1_mean": 0.39612535612535615,
+      "local_macro_f1_std": 0.006711080052118748,
+      "federated_accuracy_mean": 0.9558823529411765,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.19548872180451127,
+      "federated_macro_f1_std": 0.0,
+      "centralized_accuracy_mean": 0.9959150326797386,
+      "centralized_accuracy_std": 0.0051021225477110915,
+      "centralized_macro_f1_mean": 0.39064957437519426,
+      "centralized_macro_f1_std": 0.011421918919766846
+    },
+    {
+      "patient": "221",
+      "local_accuracy_mean": 0.9972508591065292,
+      "local_accuracy_std": 0.0011904129261641725,
+      "local_macro_f1_mean": 0.39796824044127027,
+      "local_macro_f1_std": 0.0008865878751648155,
+      "federated_accuracy_mean": 0.9965635738831615,
+      "federated_accuracy_std": 0.002380825852328345,
+      "federated_macro_f1_mean": 0.39745102010611993,
+      "federated_macro_f1_std": 0.0017824397743529056,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.4000000000000001,
+      "centralized_macro_f1_std": 6.798699777552591e-17
+    },
+    {
+      "patient": "222",
+      "local_accuracy_mean": 0.9555555555555556,
+      "local_accuracy_std": 0.015252190778324787,
+      "local_macro_f1_mean": 0.3385392350804694,
+      "local_macro_f1_std": 0.020305847970308124,
+      "federated_accuracy_mean": 0.9171717171717172,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.19135932560590094,
+      "federated_macro_f1_std": 0.0,
+      "centralized_accuracy_mean": 0.9528619528619529,
+      "centralized_accuracy_std": 0.0076483614084852025,
+      "centralized_macro_f1_mean": 0.3396104732444269,
+      "centralized_macro_f1_std": 0.009952513974810957
+    },
+    {
+      "patient": "223",
+      "local_accuracy_mean": 0.9826254826254827,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.5946067016887658,
+      "local_macro_f1_std": 0.05475640530603763,
+      "federated_accuracy_mean": 0.8494208494208495,
+      "federated_accuracy_std": 0.022760282089867946,
+      "federated_macro_f1_mean": 0.29711776910807464,
+      "federated_macro_f1_std": 0.046029909845387684,
+      "centralized_accuracy_mean": 0.9877734877734877,
+      "centralized_accuracy_std": 0.002229151618492759,
+      "centralized_macro_f1_mean": 0.682103724994528,
+      "centralized_macro_f1_std": 0.028355964178791798
+    },
+    {
+      "patient": "228",
+      "local_accuracy_mean": 0.9959250203748983,
+      "local_accuracy_std": 0.002823228700193782,
+      "local_macro_f1_mean": 0.3976649004444119,
+      "local_macro_f1_std": 0.0011248438030793935,
+      "federated_accuracy_mean": 0.980440097799511,
+      "federated_accuracy_std": 0.010657454629683797,
+      "federated_macro_f1_mean": 0.3857520119894351,
+      "federated_macro_f1_std": 0.007943612122712138,
+      "centralized_accuracy_mean": 0.9942950285248574,
+      "centralized_accuracy_std": 0.002823228700193782,
+      "centralized_macro_f1_mean": 0.3975288865546376,
+      "centralized_macro_f1_std": 0.0018884697906645506
+    },
+    {
+      "patient": "230",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 0.9985185185185186,
+      "centralized_accuracy_std": 0.0025660011963983534,
+      "centralized_macro_f1_mean": 0.1998515219005197,
+      "centralized_macro_f1_std": 0.0002571716121111969
+    },
+    {
+      "patient": "231",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.20000000000000004,
+      "local_macro_f1_std": 3.3993498887762956e-17,
+      "federated_accuracy_mean": 1.0,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.20000000000000004,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 1.0,
+      "centralized_accuracy_std": 0.0,
+      "centralized_macro_f1_mean": 0.20000000000000004,
+      "centralized_macro_f1_std": 3.3993498887762956e-17
+    },
+    {
+      "patient": "232",
+      "local_accuracy_mean": 0.9953051643192489,
+      "local_accuracy_std": 0.0016263387864496478,
+      "local_macro_f1_mean": 0.3972985353267313,
+      "local_macro_f1_std": 0.0009359625207096147,
+      "federated_accuracy_mean": 0.22253521126760564,
+      "federated_accuracy_std": 0.0,
+      "federated_macro_f1_mean": 0.07281105990783411,
+      "federated_macro_f1_std": 0.0,
+      "centralized_accuracy_mean": 0.9953051643192489,
+      "centralized_accuracy_std": 0.005863847885820085,
+      "centralized_macro_f1_mean": 0.3977308666230379,
+      "centralized_macro_f1_std": 0.0026533604556009545
+    },
+    {
+      "patient": "233",
+      "local_accuracy_mean": 0.9929424538545059,
+      "local_accuracy_std": 0.0009403098846736581,
+      "local_macro_f1_mean": 0.5419095186476303,
+      "local_macro_f1_std": 0.1501064493111573,
+      "federated_accuracy_mean": 0.97014115092291,
+      "federated_accuracy_std": 0.012005072957381104,
+      "federated_macro_f1_mean": 0.3858299347084317,
+      "federated_macro_f1_std": 0.006428627219466896,
+      "centralized_accuracy_mean": 0.9929424538545059,
+      "centralized_accuracy_std": 0.0024878261101823245,
+      "centralized_macro_f1_mean": 0.4865827621006269,
+      "centralized_macro_f1_std": 0.07777949179927227
+    },
+    {
+      "patient": "234",
+      "local_accuracy_mean": 1.0,
+      "local_accuracy_std": 0.0,
+      "local_macro_f1_mean": 0.4000000000000001,
+      "local_macro_f1_std": 6.798699777552591e-17,
+      "federated_accuracy_mean": 0.981785063752277,
+      "federated_accuracy_std": 1.3597399555105182e-16,
+      "federated_macro_f1_mean": 0.19816176470588234,
+      "federated_macro_f1_std": 3.3993498887762956e-17,
+      "centralized_accuracy_mean": 0.9969641772920461,
+      "centralized_accuracy_std": 0.0037917413469328656,
+      "centralized_macro_f1_mean": 0.3795163186214892,
+      "centralized_macro_f1_std": 0.026743972640151496
+    }
+  ]
+}
